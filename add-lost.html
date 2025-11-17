@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Lost Pet | PetMatch</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">PetMatch</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#lost-pets">Lost Pets</a>
+                <a href="index.html#found-pets">Found Pets</a>
+                <a href="add-lost.html" class="nav-button primary-btn">Add Pet</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="hamburger-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="form-page">
+        <div class="container">
+            <h1 class="page-title">Report a Lost Pet 🐾</h1>
+            <p>Please provide as much detail as possible to help us find your furry friend quickly.</p>
+
+            <form id="lostPetForm" class="pet-form">
+                
+                <div class="form-group">
+                    <label for="petName">Pet Name <span class="required">*</span></label>
+                    <input type="text" id="petName" name="petName" required placeholder="e.g., Max">
+                </div>
+
+                <fieldset>
+                    <legend>Pet Details</legend>
+
+                    <div class="form-group">
+                        <label for="petType">Pet Type <span class="required">*</span></label>
+                        <select id="petType" name="petType" required>
+                            <option value="">Select Type</option>
+                            <option value="Dog">Dog</option>
+                            <option value="Cat">Cat</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group" id="breedGroup" style="display: none;">
+                        <label for="breed">Breed <span class="required">*</span></label>
+                        <select id="breed" name="breed" required>
+                            <option value="">Select Breed</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="color">Color <span class="required">*</span></label>
+                        <select id="color" name="color" required>
+                            <option value="">Select Color</option>
+                            <option value="Black">Black</option>
+                            <option value="White">White</option>
+                            <option value="Brown">Brown</option>
+                            <option value="Golden">Golden</option>
+                            <option value="Gray">Gray</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group conditional-input" id="customColorGroup" style="display: none;">
+                        <label for="customColor">Custom Color <span class="required">*</span></label>
+                        <input type="text" id="customColor" name="customColor" placeholder="e.g., Calico, Brindle">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="size">Size <span class="required">*</span></label>
+                        <select id="size" name="size" required>
+                            <option value="">Select Size</option>
+                            <option value="Small">Small (under 15 lbs)</option>
+                            <option value="Medium">Medium (15-40 lbs)</option>
+                            <option value="Large">Large (over 40 lbs)</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group conditional-input" id="customSizeGroup" style="display: none;">
+                        <label for="customSize">Custom Size Description <span class="required">*</span></label>
+                        <input type="text" id="customSize" name="customSize" placeholder="e.g., Very small, Tiny">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Gender <span class="required">*</span></label>
+                        <select id="gender" name="gender" required>
+                            <option value="">Select Gender</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Unknown">Unknown</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="microchipID">Tag or Microchip ID (Optional)</label>
+                        <input type="number" id="microchipID" name="microchipID" placeholder="e.g., 990000000000000">
+                    </div>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Lost Details</legend>
+                    <div class="form-group">
+                        <label for="dateLost">Date Lost <span class="required">*</span></label>
+                        <input type="date" id="dateLost" name="dateLost" required max="<%= new Date().toISOString().slice(0,10) %>">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lostLocation">Lost Location <span class="required">*</span></label>
+                        <input type="text" id="lostLocation" name="lostLocation" required placeholder="Street, Neighborhood, or Park Name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description">Detailed Description <span class="required">*</span></label>
+                        <textarea id="description" name="description" rows="5" required placeholder="Describe appearance, collar color, behavior (shy, friendly), and any unique marks."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="petImage">Upload Pet Image <span class="required">*</span></label>
+                        <input type="file" id="petImage" name="petImage" accept="image/*" required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    <div class="form-group">
+                        <label for="contactNumber">Contact Number (10 Digits) <span class="required">*</span></label>
+                        <input type="tel" id="contactNumber" name="contactNumber" required placeholder="e.g., 1234567890" maxlength="10">
+                        <span class="error-message" id="contactError"></span>
+                    </div>
+                </fieldset>
+                
+                <button type="submit" class="primary-btn submit-btn">Submit Lost Pet Report</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <p class="copyright">&copy; 2025 PetMatch. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+<script src="add.js"></script>
+    
+
+</body>
+</html>

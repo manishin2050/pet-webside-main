@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetMatch | Lost & Found Pets</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">PetMatch</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="#lost-pets">Lost Pets</a>
+                <a href="#found-pet.html">Found Pets</a>
+                <a href="#add-lost.html" class="nav-button primary-btn">Add Pet</a>
+                <a href="#about">About</a>
+                <a href="#contact.html">Contact</a>
+            </nav>
+            <div class="hamburger-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Find Your Furry Friend — Help Reunite Lost Pets</h1>
+                <p>A community platform dedicated to bringing lost pets home.</p>
+                <div class="hero-actions">
+                    <a href="add-lost.html" class="primary-btn large-btn">Report Lost Pet</a>
+                    <a href="found-pet.html" class="secondary-btn large-btn">Report Found Pet</a>
+                </div>
+                
+            </div>
+        </section>
+
+        <section id="lost-pets" class="pets-section">
+            <div class="container">
+                <h2>Recently Reported Lost Pets</h2>
+                <div class="pet-grid" id="lost-pets-grid">
+                    <div class="pet-card placeholder">
+                        <p>No recent Lost Pets yet. Be the first to report!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="found-pets" class="pets-section secondary-bg">
+            <div class="container">
+                <h2>Recently Reported Found Pets</h2>
+                <div class="pet-grid" id="found-pets-grid">
+                    <div class="pet-card placeholder">
+                        <p>No recent Found Pets yet. Be the first to report!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="testimonials-section">
+            <div class="container">
+                <h2>Happy Reunions</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <img src="placeholder-person1.jpg" alt="img" class="testimonial-img">
+                        <p class="quote">"I was distraught when Max disappeared. PetMatch's listing got him back to me in just 48 hours! Thank you!"</p>
+                        <p class="author">— Mr sharma</p>
+                    </div>
+                    
+                    <div class="testimonial-card mobile-hide">
+                        <img src="placeholder-person3.jpg" alt="img" class="testimonial-img">
+                        <p class="quote">"The platform is so easy to use and very well-organized. Highly recommend for any lost pet situation."</p>
+                        <p class="author"> jaya chaturvedi</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>Our Mission</h2>
+                <p>PetMatch is built on the simple belief that every pet deserves to be safe at home. We leverage community power and technology to create fast, effective connections between owners and those who find their beloved companions. Our goal is to reduce the stress and heartache of losing a pet by providing a centralized, user-friendly platform.</p>
+            </div>
+        </section>
+        <div class="contact-container">
+    <h2>Contact Us</h2>
+    <p class="subtitle">Have questions? We’d love to hear from you.</p>
+
+    <form id="contactForm">
+
+        <div class="form-group">
+            <label>Name *</label>
+            <input type="text" id="name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Email *</label>
+            <input type="email" id="email" required>
+        </div>
+
+        <div class="form-group">
+            <label>Phone *</label>
+            <input type="text" id="phone" maxlength="10" required>
+            <p class="error" id="phoneError"></p>
+        </div>
+
+        <div class="form-group">
+            <label>Subject *</label>
+            <input type="text" id="subject" required>
+        </div>
+
+        <div class="form-group">
+            <label>Message *</label>
+            <textarea id="message" required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Send Message</button>
+
+        <p class="success" id="successMsg"></p>
+
+    </form>
+</div>
+
+
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <p class="logo">PetMatch</p>
+                    <p class="copyright">&copy; 2025 PetMatch. All Rights Reserved.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col social-links">
+                    <h4>Connect</h4>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+       
+</body>
+</html>
